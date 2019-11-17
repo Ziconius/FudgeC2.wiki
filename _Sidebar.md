@@ -1,5 +1,5 @@
 # Overview
-### [Quick start](/)	 
+### [Quick start](Home)	 
  [Features](Installation-and-Setup)
 
  [Examples](Implant-Functionality)	
