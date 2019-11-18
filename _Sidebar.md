@@ -1,8 +1,8 @@
 # Overview
 ### [Quick start](Home)	 
- [Features](Installation-and-Setup)
+ [Installation and Setup](Installation-and-Setup)
 
- [Examples](Implant-Functionality)	
+ [Implant Functionality](Implant-Functionality)	
 
  	
 
