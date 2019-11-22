@@ -1,8 +1,9 @@
 # Overview
 ### [Quick start](Home)	 
- [Installation and Setup](Installation-and-Setup)
+ [Installation and setup](Installation-and-Setup)
 
- [Implant Functionality](Implant-Functionality)	
+ [Implant functionality](Implant-Functionality)
 
+ [Implant communication](Implant-communication)
  	
 
