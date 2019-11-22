@@ -1,5 +1,4 @@
-# Overview
-### [Quick start](Home)	 
+# Overview 
  [Installation and setup](Installation-and-Setup)
 
  [Implant functionality](Implant-Functionality)
