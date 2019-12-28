@@ -17,6 +17,9 @@ These commands are being added on a regular basis, however, if there are command
 |`:: load_module [target script]` |This will load external powershell modules, such as JAWS.
 |`:: exec_module [loaded module name]` |Executes a specific function of a loaded module.
 |`:: list_modules`          |Lists all loaded modules by the implant.
+|`:: download_file [target file]`  |Downloads the target file to the FudgeC2 server
+|`:: upload_file [local file] [remote path/filename]`  |Uploads a file to the target path and specific filename
+|`:: play_audio [audio file (mp3)]`  |Plays an audio file on the compromised host.
 
 ### Adding new scripts to FudgeC2
 
