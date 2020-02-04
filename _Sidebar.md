@@ -3,6 +3,6 @@
 
  [Implant functionality](Implant-Functionality)
 
- [Implant communication](Implant-communication)
+ [Network Profiles](Network-Profiles)
  	
 
