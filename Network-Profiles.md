@@ -66,7 +66,7 @@ Takes 2 string values which will be used to identify and validate the response f
 Returns dicts which has the profile_tag as the key, and the port as the value.
 
 ### get_listener_profile_form()
-// TODO
+Returns the data needed to create an option in the 'New Listener' modal.
 a = {"name": self.name,
      "profile_tag": self.profile_tag,
      "port": "Port"}
