@@ -1,6 +1,6 @@
 Welcome to the FudgeC2 wiki!
 
-_The wiki is currently underdevelopment, for information on any missing or undocumented functionality please send a message to @ziconius on Twitter._
+_Note: The wiki is under development and may not be inline with the most recent release of FudgeC2. For information, support, or to make any suggestions feel free to message [@ziconius](https://twitter.com/Ziconius) on Twitter._
 
 For installation and configuration see:
 
