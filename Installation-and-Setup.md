@@ -1,3 +1,4 @@
+### Quick install
 A quick install of FudgeC2 can be done by running the following:
 
 ```
@@ -7,6 +8,21 @@ sudo pip3 install -r requirements.txt
 sudo python3 Controller.py
 ```
 
+### Docker
+Building and running FudgeC2 in Docker will require persistence so you do not lose campaigns data, implants, and user & listener configurations. One such method is to create a Docker Volume. You can build, mount and run via like so:
+
+```
+cd /FudgeC2
+docker build . -t fudgec2
+docker volume create fudgec2_vol
+docker run --name fudgec2_server --mount source=fudgec2_vol,target=/opt/FudgeC2/Storage fudgec2
+```
+To query your volume, you can run the below command to see where the volume is stored locally. 
+```
+docker volume inspect fudge_vol
+```
+
+### Server settings
 This will run the FudgeC2 server on port 5001, without HTTPS. You can modify these setting in the `settings.py` file. The following configurations can be altered to suit your preferences
 Settings:
 
