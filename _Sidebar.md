@@ -1,7 +1,9 @@
 # Overview 
- [Installation and setup](Installation-and-Setup)
+ [Installation and Setup](Installation-and-Setup)
 
- [Implant functionality](Implant-Functionality)
+ [Implant Functionality](Implant-Functionality)
+
+ [Implant Templates](Implant-Templates)
 
  [Network Profiles](Network-Profiles)
  * [Importing profiles](Network-Profiles#importing-network-profiles)
