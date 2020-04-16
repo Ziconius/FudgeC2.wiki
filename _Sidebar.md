@@ -9,3 +9,4 @@
  * [Importing profiles](Network-Profiles#importing-network-profiles)
  * [Creating new profiles](Network-Profiles#creating-a-new-network-profile)
 
+ [FAQ & Troubleshooting](FAQ-&-Troubleshooting)
